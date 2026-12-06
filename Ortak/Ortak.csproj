@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    ORTAK KÜTÜPHANE
+    ===============
+    Bütün bölümlerin kullandığı küçük yardımcı sınıflar burada durur.
+    Böylece her örnekte aynı "konsol yazma / sayı okuma" kodunu tekrar yazmayız.
+    Bir bölüm projesi bu kütüphaneye ProjectReference ile bağlanır.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>Egitim.Ortak</RootNamespace>
+  </PropertyGroup>
+
+</Project>

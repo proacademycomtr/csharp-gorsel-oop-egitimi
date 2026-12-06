@@ -1,0 +1,53 @@
+# ---------- .NET ----------
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.userprefs
+
+# Derleme çıktıları (eski Visual Studio projelerinden kalanlar)
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# ---------- Rider / VS Code ----------
+.idea/
+.vscode/
+*.DotSettings.user
+
+# ---------- macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ---------- Geçici dosyalar ----------
+*.tmp
+*.log
+tmp/
+
+# ---------- Eğitmen dosyaları (cevap anahtarları herkese açık olmasın) ----------
+Egitmen/
+
+# ---------- Yayın aracı (eğitmen bilgisayarında kalır) ----------
+araclar/
+
+# ---------- Yayınlanmamış bölümler (bolum_ac.py yönetir) ----------
+# Açılan bölümün satırı bu araç tarafından silinir; elle düzenlemeyin.
+2.bolum/
+3.bolum/
+4.bolum/
+5.bolum/
+6.bolum/
+7.bolum/
+8.bolum/
+9.bolum/
+10.bolum/
+11.bolum/
+12.bolum/
+13.bolum/
+14.bolum/
+15.bolum/
