@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>Bolum02.MiniProje</RootNamespace>
+    <AssemblyName>Bolum02.MiniProje</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Forms/**/*.cs" />
+    <None Include="Forms/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Ortak/Ortak.csproj" />
+  </ItemGroup>
+</Project>

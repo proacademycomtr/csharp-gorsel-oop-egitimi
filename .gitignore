@@ -37,7 +37,6 @@ araclar/
 
 # ---------- Yayınlanmamış bölümler (bolum_ac.py yönetir) ----------
 # Açılan bölümün satırı bu araç tarafından silinir; elle düzenlemeyin.
-2.bolum/
 3.bolum/
 4.bolum/
 5.bolum/
@@ -51,3 +50,4 @@ araclar/
 13.bolum/
 14.bolum/
 15.bolum/
+2.bolum/03_cozumler/

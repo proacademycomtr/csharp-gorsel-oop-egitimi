@@ -9,7 +9,7 @@
 > - Sınıfta kullanacak eğitmenler (her bölüm kendi başına bir ders planıdır)
 
 <!-- ACIK-BOLUMLER:BAS -->
-> **Şu an açık bölüm(ler): 1** — `1.bolum`
+> **Şu an açık bölüm(ler): 1, 2** — `1.bolum`, `2.bolum`
 > Diğer bölümler ders anlatıldıkça sırayla açılır; açılmayan bölümün klasörü depoda bulunmaz.
 <!-- ACIK-BOLUMLER:SON -->
 
