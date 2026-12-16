@@ -9,8 +9,8 @@
 > - Sınıfta kullanacak eğitmenler (her bölüm kendi başına bir ders planıdır)
 
 <!-- ACIK-BOLUMLER:BAS -->
-> **Şu an açık bölüm(ler): 1, 2** — `1.bolum`, `2.bolum`
-> Diğer bölümler ders anlatıldıkça sırayla açılır; açılmayan bölümün klasörü depoda bulunmaz.
+> **Tüm bölümler (1–15) açık.**
+> Örnekler, alıştırmalar, çözümler ve mini projeler birinci bölümden on beşinci bölüme kadar depoda bulunur.
 <!-- ACIK-BOLUMLER:SON -->
 
 ---

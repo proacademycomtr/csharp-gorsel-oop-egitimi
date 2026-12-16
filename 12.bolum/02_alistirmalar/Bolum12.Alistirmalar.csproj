@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>Bolum12.Alistirmalar</RootNamespace>
+    <AssemblyName>Bolum12.Alistirmalar</AssemblyName>
+  </PropertyGroup>  <ItemGroup>
+    <ProjectReference Include="../../Ortak/Ortak.csproj" />
+  </ItemGroup>
+</Project>

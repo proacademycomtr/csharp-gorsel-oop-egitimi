@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "algDiziKelimeUzun", "algDiziKelimeUzun\algDiziKelimeUzun.csproj", "{5C4220DA-5814-45A9-AB5D-0192A218E460}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C4220DA-5814-45A9-AB5D-0192A218E460}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C4220DA-5814-45A9-AB5D-0192A218E460}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C4220DA-5814-45A9-AB5D-0192A218E460}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C4220DA-5814-45A9-AB5D-0192A218E460}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
